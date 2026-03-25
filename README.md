@@ -1,11 +1,11 @@
 <div align="center">
 
 
-<picture>
+<!-- <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.png">
   <img src="./assets/hero-light.png" alt="hero">
-</picture>
+</picture> -->
 
 </div>
 
@@ -28,7 +28,7 @@
 
 <div align="center">
 
-Python • Django • DSA (Python) • Data Analysis • Data Scientist
+Python • Django • DSA (Python) • Data Analysis • Data Scientist(Not Sooooooon)
 
 </div>
 
