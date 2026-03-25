@@ -1,16 +1,41 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**thesubh213/thesubh213** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.png">
+  <img src="./assets/hero-light.png" alt="hero">
+</picture>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+<div align="center">
+
+<img src="./assets/name.svg" width="600"/>
+
+</div>
+
+---
+
+<div align="center">
+
+
+<img src="https://skillicons.dev/icons?i=python,django" />
+
+</div>
+
+<div align="center">
+
+Python • Django • DSA (Python) • Data Analysis • Data Scientist
+
+</div>
+
+---
+
+<div align="center">
+
+Everything Starts with a *
+
+</div>
