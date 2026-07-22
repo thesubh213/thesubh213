@@ -1,34 +1,25 @@
 <div align="center">
 
-
-<!-- <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.png">
-  <img src="./assets/hero-light.png" alt="hero">
-</picture> -->
+<img src="./assets/name.svg" width="100%"/>
 
 </div>
 
 ---
 
 <div align="center">
-
-<img src="./assets/name.svg" width="600"/>
-
-</div>
-
----
-
-<div align="center">
-
 
 <img src="https://skillicons.dev/icons?i=python,django" />
 
+<p>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Agentic_AI-0052CC?style=flat-square&logo=openai&logoColor=white" alt="Agentic AI" />
+</p>
+
 </div>
 
 <div align="center">
 
-Python • Django • DSA (Python) • Data Analysis • Data Scientist(Not Sooooooon)
+Python • Django • LangChain • Agentic AI • DSA (Python) • Data Analysis • Data Scientist (Not Sooooooon)
 
 </div>
 
