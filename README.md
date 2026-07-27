@@ -19,7 +19,7 @@
 
 <div align="center">
 
-Python • Django • LangChain • Agentic AI • DSA (Python) • Data Analysis • Data Scientist (Not Sooooooon)
+Python • Django • LangChain • Agentic AI • DSA (Python) 
 
 </div>
 
